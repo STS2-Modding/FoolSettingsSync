@@ -1,0 +1,40 @@
+{
+ "mods": {
+  "ClaudeFool": {
+   "verified": [
+    "1.0.0-07e4bf8c6d"
+   ],
+   "notes": "The MOD does not sync its settings; the patch shares them over the Steam lobby.",
+   "hooks": [
+    {
+     "patch": "FoolSettingsSync",
+     "member": "Settings.GetInt",
+     "signatures": [
+      "public static int GetInt(string key)"
+     ]
+    },
+    {
+     "patch": "FoolSettingsSync",
+     "member": "Settings.SetInt",
+     "signatures": [
+      "public static void SetInt(string key, int value)"
+     ]
+    },
+    {
+     "patch": "FoolSettingsSync",
+     "member": "Settings.GetBool",
+     "signatures": [
+      "public static bool GetBool(string key)"
+     ]
+    },
+    {
+     "patch": "FoolSettingsSync",
+     "member": "Settings.SetBool",
+     "signatures": [
+      "public static void SetBool(string key, bool value)"
+     ]
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- One simulated player: the patch's own source, unchanged, over stand-ins for Godot, Steam, the game and the MOD.
+       The test loads this assembly once per player, so every player has their own statics. -->
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <NoWarn>CS8618;CS0649</NoWarn>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../Support/FakeLobby/FakeLobby.csproj" Private="false" />
+    <Reference Include="0Harmony"><HintPath>$(GameData)\0Harmony.dll</HintPath></Reference>
+    <Compile Include="../Support/GodotStubs.cs" Link="GodotStubs.cs" />
+    <Compile Include="../Support/SteamStubs.cs" Link="SteamStubs.cs" />
+    <Compile Include="../Support/GameStubs.cs" Link="GameStubs.cs" />
+    <Compile Include="../Support/ScopedAccess.cs" Link="ScopedAccess.cs" />
+    <Compile Include="../Support/SeatBase.cs" Link="SeatBase.cs" />
+    <Compile Include="../../src/Main.cs" Link="FoolSettingsSync.cs" />
+  </ItemGroup>
+</Project>

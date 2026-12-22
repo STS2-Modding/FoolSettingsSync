@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net9.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <UseAppHost>false</UseAppHost>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../Support/FakeLobby/FakeLobby.csproj" />
+    <ProjectReference Include="../Player/Player.csproj" ReferenceOutputAssembly="false" OutputItemType="None" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="$(GameData)\0Harmony.dll" Link="0Harmony.dll" CopyToOutputDirectory="PreserveNewest" />
+    <Compile Include="../Support/Runner.cs" Link="Runner.cs" />
+    <Compile Include="../Support/Installed.cs" Link="Installed.cs" />
+  </ItemGroup>
+</Project>

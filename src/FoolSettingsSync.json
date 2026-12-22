@@ -1,0 +1,15 @@
+{
+  "id": "FoolSettingsSync",
+  "name": "[Patch] Claude Fool: shared effect settings",
+  "author": "LoserCorgi",
+  "description": "Shares the Claude Fool effect levels and kill movie settings with the lobby.",
+  "version": "1.0.0",
+  "has_pck": false,
+  "has_dll": true,
+  "affects_gameplay": false,
+  "dependencies": [
+    {
+      "id": "ClaudeFool"
+    }
+  ]
+}
